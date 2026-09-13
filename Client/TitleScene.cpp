@@ -223,15 +223,15 @@ void CTitleScene::DrawTitleMainWindow()
             ImTextureID multiTex  = CImGuiManager::GetInstance().GetTexture("multi");
             ImTextureID exitTex   = CImGuiManager::GetInstance().GetTexture("exit");
 
-            if (ImageButtonWithText((long long)singleTex, "##single", btnSize)) {
-                // 싱글 모드
-                g_is_single = true;
-                CSceneManager::GetInstance().ChangeScene(SCENE_TYPE::CUSTOMS);
-                PlayClickSound();
-            }
-            CheckHoverSound();
-            ImGui::Spacing();
-            ImGui::Spacing();
+            //if (ImageButtonWithText((long long)singleTex, "##single", btnSize)) {
+            //    // 싱글 모드
+            //    g_is_single = true;
+            //    CSceneManager::GetInstance().ChangeScene(SCENE_TYPE::CUSTOMS);
+            //    PlayClickSound();
+            //}
+            //CheckHoverSound();
+            //ImGui::Spacing();
+            //ImGui::Spacing();
 
             if (ImageButtonWithText((long long)multiTex, "##multi", btnSize)) {
                 SetUIState(TitleUIState::MultiSelect);
